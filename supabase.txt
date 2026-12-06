@@ -1,0 +1,13 @@
+credenciales:
+[Cuando retomes, podemos:
+Crear un proyecto gratuito en Supabase.
+Instalar @supabase/supabase-js en tu librería Vue.
+Conectar el DarkRegisterForm y DarkLoginForm para que creen e inicien sesión de usuarios reales en la nube.
+Crear el layout de autenticación en Laravel para que se vea profesional dentro de tu plantilla.
+¡Es una arquitectura muy sólida! Descansa, que el código está seguro en Git y mañana lo hacemos realidad. 🚀🌙]
+
+    (luciferprincipedelastinietblas@gmail.com)
+[(ratadetierra'laravel-login) (F81VVQlx78aCJlCB) ] con github
+[url:del proyecto:(https://vsckrpvpeoeegbbmcfzh.supabase.co)]
+
+key_clave_publica(sb_publishable_qGsbHoOZ_5940TJeVmJKOw_GPmeagtN)
