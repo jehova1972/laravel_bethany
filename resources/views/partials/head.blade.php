@@ -24,4 +24,7 @@
 <!-- Main CSS File -->
 <link href="{{ asset('bethany/css/main.css') }}" rel="stylesheet">
 
+<!-- Vite Assets (Carga Vue y nuestros componentes) -->
+@vite(['resources/css/app.css', 'resources/js/app.js'])
+
 @stack('styles')

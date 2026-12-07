@@ -16,8 +16,7 @@
         <a href="#about" class="btn-get-started">Get Started</a>
       </div>
     </div>
-  </div>
-
+  </div>r
 </section><!-- /Hero Section -->
 
 <!-- Clients Section -->
@@ -56,9 +55,9 @@
   </div>
 
 </section><!-- /Clients Section -->
-    </div>
+</div>
 
-  </div>
+</div>
 
 </section><!-- /Clients Section -->
 
@@ -165,9 +164,9 @@
   </div>
 
 </section><!-- /Why Us Section -->
-    </div>
+</div>
 
-  </div>
+</div>
 
 </section><!-- /Why Us Section -->
 
@@ -240,58 +239,58 @@
           <p>Ut excepturi voluptatem nisi sed. Quidem fuga consequatur. Minus ea aut. Vel qui id voluptas adipisci eos earum corrupti.</p>
         </div>
       </div><!-- End Service Item -->
-        </div>
-      </div><!-- End Service Item -->
-
-      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-        <div class="service-item position-relative">
-          <div class="icon">
-            <i class="bi bi-easel"></i>
-          </div>
-          <a href="#" class="stretched-link">
-            <h3>Ledo Markt</h3>
-          </a>
-          <p>Ut excepturi voluptatem nisi sed. Quidem fuga consequatur. Minus ea aut. Vel qui id voluptas adipisci eos earum corrupti.</p>
-        </div>
-      </div><!-- End Service Item -->
-
-      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
-        <div class="service-item position-relative">
-          <div class="icon">
-            <i class="bi bi-bounding-box-circles"></i>
-          </div>
-          <a href="#" class="stretched-link">
-            <h3>Asperiores Commodit</h3>
-          </a>
-          <p>Non et temporibus minus omnis sed dolor esse consequatur. Cupiditate sed error ea fuga sit provident adipisci neque.</p>
-        </div>
-      </div><!-- End Service Item -->
-
-      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
-        <div class="service-item position-relative">
-          <div class="icon">
-            <i class="bi bi-calendar4-week"></i>
-          </div>
-          <a href="#" class="stretched-link">
-            <h3>Velit Doloremque</h3>
-          </a>
-          <p>Cumque et suscipit saepe. Est maiores autem enim facilis ut aut ipsam corporis aut. Sed animi at autem alias eius labore.</p>
-        </div>
-      </div><!-- End Service Item -->
-
-      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
-        <div class="service-item position-relative">
-          <div class="icon">
-            <i class="bi bi-chat-square-text"></i>
-          </div>
-          <a href="#" class="stretched-link">
-            <h3>Dolori Architecto</h3>
-          </a>
-          <p>Hic molestias ea quibusdam eos. Fugiat enim doloremque aut neque non et debitis iure. Corrupti recusandae ducimus enim.</p>
-        </div>
-      </div><!-- End Service Item -->
-
     </div>
+  </div><!-- End Service Item -->
+
+  <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+    <div class="service-item position-relative">
+      <div class="icon">
+        <i class="bi bi-easel"></i>
+      </div>
+      <a href="#" class="stretched-link">
+        <h3>Ledo Markt</h3>
+      </a>
+      <p>Ut excepturi voluptatem nisi sed. Quidem fuga consequatur. Minus ea aut. Vel qui id voluptas adipisci eos earum corrupti.</p>
+    </div>
+  </div><!-- End Service Item -->
+
+  <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+    <div class="service-item position-relative">
+      <div class="icon">
+        <i class="bi bi-bounding-box-circles"></i>
+      </div>
+      <a href="#" class="stretched-link">
+        <h3>Asperiores Commodit</h3>
+      </a>
+      <p>Non et temporibus minus omnis sed dolor esse consequatur. Cupiditate sed error ea fuga sit provident adipisci neque.</p>
+    </div>
+  </div><!-- End Service Item -->
+
+  <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+    <div class="service-item position-relative">
+      <div class="icon">
+        <i class="bi bi-calendar4-week"></i>
+      </div>
+      <a href="#" class="stretched-link">
+        <h3>Velit Doloremque</h3>
+      </a>
+      <p>Cumque et suscipit saepe. Est maiores autem enim facilis ut aut ipsam corporis aut. Sed animi at autem alias eius labore.</p>
+    </div>
+  </div><!-- End Service Item -->
+
+  <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+    <div class="service-item position-relative">
+      <div class="icon">
+        <i class="bi bi-chat-square-text"></i>
+      </div>
+      <a href="#" class="stretched-link">
+        <h3>Dolori Architecto</h3>
+      </a>
+      <p>Hic molestias ea quibusdam eos. Fugiat enim doloremque aut neque non et debitis iure. Corrupti recusandae ducimus enim.</p>
+    </div>
+  </div><!-- End Service Item -->
+
+  </div>
 
   </div>
 
@@ -443,8 +442,8 @@
   </div>
 
 </section><!-- /Portfolio Section -->
-    </div>
-  </div>
+</div>
+</div>
 
 </section><!-- /Portfolio Section -->
 
@@ -456,9 +455,15 @@
         {
           "loop": false,
           "speed": 600,
-          "autoplay": { "delay": 5000 },
+          "autoplay": {
+            "delay": 5000
+          },
           "slidesPerView": 1,
-          "pagination": { "el": ".swiper-pagination", "type": "bullets", "clickable": true }
+          "pagination": {
+            "el": ".swiper-pagination",
+            "type": "bullets",
+            "clickable": true
+          }
         }
       </script>
       <div class="swiper-wrapper">
@@ -486,87 +491,87 @@
             </div>
           </div>
         </div>
-"img-fluid testimonial-img" alt="">
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="swiper-slide">
-          <div class="testimonial-item">
-            <div class="row gy-4 justify-content-center">
-              <div class="col-lg-6">
-                <div class="testimonial-content">
-                  <p>
-                    <i class="bi bi-quote quote-icon-left"></i>
-                    <span>Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.</span>
-                    <i class="bi bi-quote quote-icon-right"></i>
-                  </p>
-                  <h3>Sara Wilsson</h3>
-                  <h4>Designer</h4>
-                  <div class="stars">
-                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
-                  </div>
-                </div>
-              </div>
-              <div class="col-lg-2 text-center">
-                <img src="{{ asset('bethany/img/testimonials/testimonials-2.jpg') }}" class="img-fluid testimonial-img" alt="">
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="swiper-slide">
-          <div class="testimonial-item">
-            <div class="row gy-4 justify-content-center">
-              <div class="col-lg-6">
-                <div class="testimonial-content">
-                  <p>
-                    <i class="bi bi-quote quote-icon-left"></i>
-                    <span>Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.</span>
-                    <i class="bi bi-quote quote-icon-right"></i>
-                  </p>
-                  <h3>Jena Karlis</h3>
-                  <h4>Store Owner</h4>
-                  <div class="stars">
-                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
-                  </div>
-                </div>
-              </div>
-              <div class="col-lg-2 text-center">
-                <img src="{{ asset('bethany/img/testimonials/testimonials-3.jpg') }}" class="img-fluid testimonial-img" alt="">
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="swiper-slide">
-          <div class="testimonial-item">
-            <div class="row gy-4 justify-content-center">
-              <div class="col-lg-6">
-                <div class="testimonial-content">
-                  <p>
-                    <i class="bi bi-quote quote-icon-left"></i>
-                    <span>Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.</span>
-                    <i class="bi bi-quote quote-icon-right"></i>
-                  </p>
-                  <h3>John Larson</h3>
-                  <h4>Entrepreneur</h4>
-                  <div class="stars">
-                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
-                  </div>
-                </div>
-              </div>
-              <div class="col-lg-2 text-center">
-                <img src="{{ asset('bethany/img/testimonials/testimonials-4.jpg') }}" class="img-fluid testimonial-img" alt="">
-              </div>
-            </div>
-          </div>
-        </div>
-
+        "img-fluid testimonial-img" alt="">
       </div>
-      <div class="swiper-pagination"></div>
     </div>
+  </div>
+  </div>
+
+  <div class="swiper-slide">
+    <div class="testimonial-item">
+      <div class="row gy-4 justify-content-center">
+        <div class="col-lg-6">
+          <div class="testimonial-content">
+            <p>
+              <i class="bi bi-quote quote-icon-left"></i>
+              <span>Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.</span>
+              <i class="bi bi-quote quote-icon-right"></i>
+            </p>
+            <h3>Sara Wilsson</h3>
+            <h4>Designer</h4>
+            <div class="stars">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-2 text-center">
+          <img src="{{ asset('bethany/img/testimonials/testimonials-2.jpg') }}" class="img-fluid testimonial-img" alt="">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="swiper-slide">
+    <div class="testimonial-item">
+      <div class="row gy-4 justify-content-center">
+        <div class="col-lg-6">
+          <div class="testimonial-content">
+            <p>
+              <i class="bi bi-quote quote-icon-left"></i>
+              <span>Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.</span>
+              <i class="bi bi-quote quote-icon-right"></i>
+            </p>
+            <h3>Jena Karlis</h3>
+            <h4>Store Owner</h4>
+            <div class="stars">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-2 text-center">
+          <img src="{{ asset('bethany/img/testimonials/testimonials-3.jpg') }}" class="img-fluid testimonial-img" alt="">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="swiper-slide">
+    <div class="testimonial-item">
+      <div class="row gy-4 justify-content-center">
+        <div class="col-lg-6">
+          <div class="testimonial-content">
+            <p>
+              <i class="bi bi-quote quote-icon-left"></i>
+              <span>Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.</span>
+              <i class="bi bi-quote quote-icon-right"></i>
+            </p>
+            <h3>John Larson</h3>
+            <h4>Entrepreneur</h4>
+            <div class="stars">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-2 text-center">
+          <img src="{{ asset('bethany/img/testimonials/testimonials-4.jpg') }}" class="img-fluid testimonial-img" alt="">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  </div>
+  <div class="swiper-pagination"></div>
+  </div>
   </div>
 </section><!-- /Testimonials Section -->
 
@@ -607,83 +612,41 @@
           </div>
         </div>
       </div>
-      </div>
-
-      <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="300">
-        <div class="member">
-          <img src="{{ asset('bethany/img/team/team-3.jpg') }}" class="img-fluid" alt="">
-          <h4>William Anderson</h4>
-          <span>Content</span>
-          <div class="social">
-            <a href="#"><i class="bi bi-twitter-x"></i></a>
-            <a href="#"><i class="bi bi-facebook"></i></a>
-            <a href="#"><i class="bi bi-instagram"></i></a>
-            <a href="#"><i class="bi bi-linkedin"></i></a>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="400">
-        <div class="member">
-          <img src="{{ asset('bethany/img/team/team-4.jpg') }}" class="img-fluid" alt="">
-          <h4>Amanda Jepson</h4>
-          <span>Accountant</span>
-          <div class="social">
-            <a href="#"><i class="bi bi-twitter-x"></i></a>
-            <a href="#"><i class="bi bi-facebook"></i></a>
-            <a href="#"><i class="bi bi-instagram"></i></a>
-            <a href="#"><i class="bi bi-linkedin"></i></a>
-          </div>
-        </div>
-      </div>
-
     </div>
+
+    <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="300">
+      <div class="member">
+        <img src="{{ asset('bethany/img/team/team-3.jpg') }}" class="img-fluid" alt="">
+        <h4>William Anderson</h4>
+        <span>Content</span>
+        <div class="social">
+          <a href="#"><i class="bi bi-twitter-x"></i></a>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="400">
+      <div class="member">
+        <img src="{{ asset('bethany/img/team/team-4.jpg') }}" class="img-fluid" alt="">
+        <h4>Amanda Jepson</h4>
+        <span>Accountant</span>
+        <div class="social">
+          <a href="#"><i class="bi bi-twitter-x"></i></a>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+
+  </div>
   </div>
 </section><!-- /Team Section -->
 
 <!-- Contact Section -->
-<section id="contact" class="contact section">
-  <div class="container section-title" data-aos="fade-up">
-    <h2>Contact</h2>
-    <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
-  </div>
-
-  <div class="container" data-aos="fade-up" data-aos-delay="100">
-    <div class="row gy-4">
-      <div class="col-lg-5">
-        <div class="info-wrap">
-          <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
-            <i class="bi bi-geo-alt flex-shrink-0"></i>
-            <div><h3>Address</h3><p>A108 Adam Street, New York, NY 535022</p></div>
-          </div>
-          <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
-            <i class="bi bi-telephone flex-shrink-0"></i>
-            <div><h3>Call Us</h3><p>+1 5589 55488 55</p></div>
-          </div>
-          <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
-            <i class="bi bi-envelope flex-shrink-0"></i>
-            <div><h3>Email Us</h3><p>info@example.com</p></div>
-          </div>
-          <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d48389.78314118045!2d-74.006138!3d40.710059!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a22a3bda30d%3A0xb89d1fe6bc499443!2sDowntown%20Conference%20Center!5e0!3m2!1sen!2sus!4v1676961268712!5m2!1sen!2sus" frameborder="0" style="border:0; width: 100%; height: 270px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-        </div>
-      </div>
-
-      <div class="col-lg-7">
-        <form action="#" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
-          @csrf
-          <div class="row gy-4">
-            <div class="col-md-6"><label for="name-field" class="pb-2">Your Name</label><input type="text" name="name" id="name-field" class="form-control" required></div>
-            <div class="col-md-6"><label for="email-field" class="pb-2">Your Email</label><input type="email" class="form-control" name="email" id="email-field" required></div>
-            <div class="col-md-12"><label for="subject-field" class="pb-2">Subject</label><input type="text" class="form-control" name="subject" id="subject-field" required></div>
-            <div class="col-md-12"><label for="message-field" class="pb-2">Message</label><textarea class="form-control" name="message" rows="10" id="message-field" required></textarea></div>
-            <div class="col-md-12 text-center">
-              <div class="loading">Loading</div><div class="error-message"></div><div class="sent-message">Your message has been sent. Thank you!</div>
-              <button type="submit">Send Message</button>
-            </div>
-          </div>
-        </form>
-      </div>
-    </div>
-  </div>
-</section><!-- /Contact Section -->
+@include('partials.contact')
+<!-- /Contact Section -->
 @endsection

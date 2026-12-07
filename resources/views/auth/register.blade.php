@@ -14,8 +14,8 @@
         <neo-tokyo-grid></neo-tokyo-grid>
         <div style="position: relative; z-index: 1; display: flex; justify-content: center; align-items: center; min-height: 100vh;">
             <dark-register-form
-                @success="console.log('Registro exitoso:', $event)"
-                @sign-in="window.location.href='/login'"
+                @success="goToLogin"
+                @sign-in="goToLogin"
             ></dark-register-form>
         </div>
     </div>
