@@ -56,3 +56,37 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+
+# 🚀 Laravel Bethany - Auth & Contacto
+
+Proyecto web moderno construido con **Laravel** y **Vue 3**, utilizando la plantilla Bethany como base. Este proyecto implementa un sistema de autenticación robusto con Supabase y un formulario de contacto dinámico, diseñado con una arquitectura de componentes optimizada para despliegue en plataformas como **Vercel**.
+
+## ✨ Características Principales
+
+- 🔐 **Autenticación con Supabase:** Login y Registro (`DarkLoginForm` y `DarkRegisterForm`) con validaciones en tiempo real y manejo de estados.
+- 📬 **Formulario de Contacto Vue:** Componente `ContactForm` con validación, estados de carga/éxito/error y persistencia en base de datos SQLite.
+- ⚡ **Arquitectura Vite + Vue 3:** Uso de Composition API (`<script setup>`) para un rendimiento óptimo.
+- 🔄 **Sincronización de Componentes:** Script personalizado (`npm run sync`) que permite mantener una librería de componentes externa (`jehova_components_login`) y sincronizarla localmente, garantizando compatibilidad total con Vercel (sin `npm link`).
+- 🌍 **Configuración Regional:** Zona horaria configurada en `America/Montevideo` para registros precisos.
+- 🎨 **Diseño Responsivo:** Basado en la plantilla Bethany (Bootstrap 5 + AOS animations).
+
+## 🛠️ Stack Tecnológico
+
+- **Backend:** Laravel 11 (PHP 8.x)
+- **Frontend:** Vue 3 (Composition API), Vite
+- **Base de Datos:** SQLite (Migraciones incluidas)
+- **Autenticación:** Supabase (`@supabase/supabase-js`)
+- **HTTP Client:** Axios
+- **Estilos:** Bootstrap 5, CSS personalizado
+
+---
+
+## ⚙️ Instalación y Configuración Local
+
+Sigue estos pasos para levantar el proyecto en tu entorno de desarrollo:
+
+### 1. Clonar el repositorio
+```bash
+git clone https://github.com/jehova1972/laravel_bethany.git
+cd laravel_bethany
